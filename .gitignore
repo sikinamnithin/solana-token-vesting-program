@@ -1,0 +1,37 @@
+# Anchor
+.anchor
+target/
+**/*.rs.bk
+test-ledger/
+
+# IDL
+!programs/**/target/idl/
+!programs/**/target/types/
+
+# Build artifacts
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
+
+# Vercel
+.vercel
